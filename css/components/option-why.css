@@ -1,0 +1,119 @@
+.option-why {
+  margin-bottom: 80px;
+  .option-why-title {
+    margin-bottom: 40px;
+  }
+  .option-why-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    @media (max-width: 1024px) {
+      grid-template-columns: 1fr;
+    }
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      height: 100%;
+      p {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 130%;
+        color: #333;
+      }
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: auto;
+      @media (max-width: 767px) {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+  .btn-video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 40px;
+    padding: 14px 20px;
+    background: #ffe02b;
+    transition: 0.3s ease;
+
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    @media (any-hover: hover) {
+      &:hover {
+        background-color: #000;
+        color: #ffe02b;
+      }
+    }
+  }
+
+  .btn-docs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 40px;
+    padding: 14px;
+    background: #000;
+    transition: 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+    @media (any-hover: hover) {
+      &:hover {
+        background-color: #ffe02b;
+        color: #000;
+
+        svg path {
+          fill: #000;
+        }
+      }
+    }
+  }
+
+  .option-why-slider {
+    position: relative;
+    min-width: 0;
+    .option-why-slider-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 2;
+
+      .option-why-slider-nav-btn {
+        cursor: pointer;
+      }
+    }
+
+    .swiper-slide > img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
